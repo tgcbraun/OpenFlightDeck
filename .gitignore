@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.zip
+FE-snapshot*.json
+XP12_Datarefs.json
+Felis_Datarefs.json
+Felis_FE_*.txt
+OFD-switches.txt
