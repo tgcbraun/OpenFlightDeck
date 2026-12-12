@@ -4,7 +4,7 @@ Run a classic flight instrument panel on a second monitor while flying in X-Plan
 
 **v5.1 · Experimental · For flight simulation only**
 
-![Felis 747-200 overhead in demo mode](docs/overhead.png)
+![Daytime flight instruments with four engine gauges and fuel summary](docs/instruments-day.png)
 
 ## Try the demo
 
@@ -26,11 +26,31 @@ To run the panel on another computer on your trusted LAN, start the bridge there
 
 ## Panels
 
-- **Instruments** displays flight instruments, selected MCP targets, flaps and navigation information. **Engines** toggles the engine gauges and fuel summary.
-- **Overhead** groups ignition, INS, lights, heat and hydraulic switches in a classic 747 layout. Exterior lighting runs along the lower edge.
-- **Engineer** covers electrical power, APU, air, hydraulics and fuel. Select **Engine** within this station for start monitoring and commands.
+### Flight instruments at night
 
-![Flight engineer station in demo mode](docs/engineer.png)
+**Instruments** displays flight instruments, selected MCP targets, flaps and navigation information. **Engines** toggles the engine gauges and fuel summary.
+
+![Night lighting on the flight instruments and engine gauges](docs/instruments-night.png)
+
+### Overhead
+
+**Overhead** groups ignition, INS, lights, heat and hydraulic switches in a classic 747 layout. Exterior lighting runs along the lower edge.
+
+![Felis 747-200 overhead with exterior lights along the lower edge](docs/felis-overhead.png)
+
+### Flight engineer
+
+**Engineer** covers electrical power, APU, air, hydraulics and fuel.
+
+![Felis 747-200 flight engineer station with power, air, hydraulic and fuel controls](docs/felis-engineer.png)
+
+### Engine start monitor
+
+Select **Engine** within this station for start monitoring and commands.
+
+![Start gauges and starter controls for all four engines](docs/engine-start.png)
+
+## Live operation
 
 The main instruments use standard X-Plane datarefs. Interactive systems require a detected Felis 747-200 or demo mode. Live controls can change the simulated aircraft, including shutting down an engine. Check cockpit indications after each action. Full live startup validation, INS calibration and variant testing remain in progress.
 
